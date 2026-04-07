@@ -633,8 +633,8 @@ User: "Help me apply for ADIP scheme wheelchair"
 | **Param-1 Generation** | **8-15s** | **Bottleneck** |
 | Translation | 1-2s | IndicTrans2 INT8 |
 | TTS Audio | 1-3s | gTTS API |
-| **Total (text input)** | **~12-22s** | |
-| **Total (voice input)** | **~14-25s** | |
+| **Total (text input)** | **~10-20s** | |
+| **Total (voice input)** | **~11-23s** | |
 
 ### Retrieval Quality Metrics (Target)
 

@@ -129,7 +129,7 @@ This document provides a complete script for your hackathon presentation, demo f
 
 ### [1:00 - 1:30] Demo Scenario 2: Application Drafting
 
-*Visual: Type "Help me apply for disability pension"*
+*Visual: Type "Help me apply for the disability pension scheme"*
 
 > "Now I ask for help applying."
 > [Show generated letter]
